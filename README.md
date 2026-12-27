@@ -1,4 +1,7 @@
 # بيانات مباريات الرياضات الجماعية — Team ball sports match score dataset
+
+![لقطة من البرنامج / Screenshot](shots/01-overview-ar.png)
+
 ### تطبيق تحليل ومحاكاة من ملف واحد يعمل بدون إنترنت — single-file offline analysis and simulation app
 
 ---
