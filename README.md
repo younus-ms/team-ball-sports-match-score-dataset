@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/01-overview-ar.png)
 
+**أسئلة يجيبها:** هل تراجعت أفضلية الأرض؟ وأي الفرق تسجل أكثر خارج أرضها؟
+**Questions it answers:** Did home advantage decline, and which teams score more away from home?
+
 ### تطبيق تحليل ومحاكاة من ملف واحد يعمل بدون إنترنت — single-file offline analysis and simulation app
 
 ---
@@ -172,3 +175,19 @@ data/                      the twelve source files as published
 build/                     build inputs (CSS, split JS, snapshot script, assembler)
 verify/                    the three verification scripts
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/TeamBallSports.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/TeamBallSports.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
